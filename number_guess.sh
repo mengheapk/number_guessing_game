@@ -20,7 +20,6 @@ else
   echo "Welcome back, $DB_USERNAME! You have played $GAMES_PLAYED games, and your best game took $BEST_GAME guesses."
 fi
 
-
 echo "Guess the secret number between 1 and 1000:"
 NUMBER_OF_GUESSES=0
 
@@ -47,7 +46,6 @@ do
     echo "It's higher than that, guess again:"
   fi
 done
-
 
 INSERT_GAME_RESULT=$($PSQL "INSERT INTO games(user_id, guesses) VALUES($USER_ID, $NUMBER_OF_GUESSES)")
 
