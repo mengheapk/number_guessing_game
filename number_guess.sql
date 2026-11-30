@@ -144,6 +144,41 @@ INSERT INTO public.games VALUES (11, 6, 370);
 INSERT INTO public.games VALUES (12, 5, 139);
 INSERT INTO public.games VALUES (13, 5, 721);
 INSERT INTO public.games VALUES (14, 5, 876);
+INSERT INTO public.games VALUES (15, 7, 741);
+INSERT INTO public.games VALUES (16, 7, 121);
+INSERT INTO public.games VALUES (17, 8, 817);
+INSERT INTO public.games VALUES (18, 8, 85);
+INSERT INTO public.games VALUES (19, 7, 131);
+INSERT INTO public.games VALUES (20, 7, 685);
+INSERT INTO public.games VALUES (21, 7, 334);
+INSERT INTO public.games VALUES (22, 9, 231);
+INSERT INTO public.games VALUES (23, 9, 918);
+INSERT INTO public.games VALUES (24, 10, 193);
+INSERT INTO public.games VALUES (25, 10, 224);
+INSERT INTO public.games VALUES (26, 9, 817);
+INSERT INTO public.games VALUES (27, 9, 529);
+INSERT INTO public.games VALUES (28, 9, 443);
+INSERT INTO public.games VALUES (29, 11, 800);
+INSERT INTO public.games VALUES (30, 11, 477);
+INSERT INTO public.games VALUES (31, 12, 895);
+INSERT INTO public.games VALUES (32, 12, 30);
+INSERT INTO public.games VALUES (33, 11, 892);
+INSERT INTO public.games VALUES (34, 11, 268);
+INSERT INTO public.games VALUES (35, 11, 793);
+INSERT INTO public.games VALUES (36, 13, 598);
+INSERT INTO public.games VALUES (37, 13, 829);
+INSERT INTO public.games VALUES (38, 14, 473);
+INSERT INTO public.games VALUES (39, 14, 535);
+INSERT INTO public.games VALUES (40, 13, 131);
+INSERT INTO public.games VALUES (41, 13, 93);
+INSERT INTO public.games VALUES (42, 13, 761);
+INSERT INTO public.games VALUES (43, 15, 364);
+INSERT INTO public.games VALUES (44, 15, 474);
+INSERT INTO public.games VALUES (45, 16, 105);
+INSERT INTO public.games VALUES (46, 16, 627);
+INSERT INTO public.games VALUES (47, 15, 353);
+INSERT INTO public.games VALUES (48, 15, 318);
+INSERT INTO public.games VALUES (49, 15, 56);
 
 
 --
@@ -156,20 +191,30 @@ INSERT INTO public.users VALUES (3, 'user_1796021965779');
 INSERT INTO public.users VALUES (4, 'user_1796021965778');
 INSERT INTO public.users VALUES (5, 'user_1796021999535');
 INSERT INTO public.users VALUES (6, 'user_1796021999534');
+INSERT INTO public.users VALUES (7, 'user_1796022020983');
+INSERT INTO public.users VALUES (8, 'user_1796022020982');
+INSERT INTO public.users VALUES (9, 'user_1796022075180');
+INSERT INTO public.users VALUES (10, 'user_1796022075179');
+INSERT INTO public.users VALUES (11, 'user_1796022136881');
+INSERT INTO public.users VALUES (12, 'user_1796022136880');
+INSERT INTO public.users VALUES (13, 'user_1796022145550');
+INSERT INTO public.users VALUES (14, 'user_1796022145549');
+INSERT INTO public.users VALUES (15, 'user_1796022148866');
+INSERT INTO public.users VALUES (16, 'user_1796022148865');
 
 
 --
 -- Name: games_game_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.games_game_id_seq', 14, true);
+SELECT pg_catalog.setval('public.games_game_id_seq', 49, true);
 
 
 --
 -- Name: users_user_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.users_user_id_seq', 6, true);
+SELECT pg_catalog.setval('public.users_user_id_seq', 16, true);
 
 
 --
