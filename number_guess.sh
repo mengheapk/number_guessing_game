@@ -26,6 +26,7 @@ NUMBER_OF_GUESSES=0
 while true
 do
   read GUESS
+  NUMBER_OF_GUESSES=$(( NUMBER_OF_GUESSES + 1 ))
 
   if [[ ! $GUESS =~ ^[0-9]+$ ]]
   then
@@ -33,7 +34,6 @@ do
     continue
   fi
 
-  NUMBER_OF_GUESSES=$(( NUMBER_OF_GUESSES + 1 ))
   GUESS=$(( 10#$GUESS ))
 
   if (( GUESS == SECRET_NUMBER ))
